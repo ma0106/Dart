@@ -11,6 +11,7 @@ class AppRoutes {
     MenuOption(route: 'listview2', icon: Icons.list_alt_sharp, name: 'ListView tipo 2', screen: const ListView2Screen()),
     MenuOption(route: 'alert', icon: Icons.add_alert_outlined, name: 'Alertas - Alerts', screen: const AlertScreen()),
     MenuOption(route: 'card', icon: Icons.card_giftcard_outlined, name: 'Tarjetas - Cards', screen: const CardScreen()),
+    MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Circle Avatar', screen: const AvatarScreen()),
   ];
 
 
