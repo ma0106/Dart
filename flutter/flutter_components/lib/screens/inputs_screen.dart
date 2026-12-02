@@ -34,12 +34,16 @@ class InputsScreen extends StatelessWidget {
                  helperText: 'Solo letras',
                  suffixIcon: Icons.person,
                  icon: Icons.person_outline,
+                  formProperty: 'nombre',
+                  formValues: formValues,
                ),
                SizedBox(height: 30),
                CustomTextFormField(
                  hintText: 'Apellidos',
                  labelText: 'Apellidos de usuario',
                  icon: Icons.person_outline,
+                  formProperty: 'apellidos',
+                  formValues: formValues,
                ),
                SizedBox(height: 30),
                CustomTextFormField(
@@ -47,6 +51,8 @@ class InputsScreen extends StatelessWidget {
                  labelText: 'E-mail del usuario',
                  icon: Icons.alternate_email,
                  keyboardType: TextInputType.emailAddress,
+                  formProperty: 'e-mail',
+                  formValues: formValues,
                ),
                SizedBox(height: 30),
                CustomTextFormField(
@@ -55,7 +61,23 @@ class InputsScreen extends StatelessWidget {
                  icon: Icons.lock,
                  keyboardType: TextInputType.text,
                  obscureText: true,
+                  formProperty: 'password',
+                  formValues: formValues,
                ),
+                SizedBox(height: 30),
+                DropdownButtonFormField(
+                  initialValue: 'usuario',
+                  items: [
+                    DropdownMenuItem(child: Text('Usuario'), value: 'usuario'),
+                    DropdownMenuItem(child: Text('Administrador'), value: 'administrador'),
+                    DropdownMenuItem(child: Text('Editor'), value: 'editor'),
+                    DropdownMenuItem(child: Text('Programador'), value: 'Programador'),
+                  ],
+                  onChanged: (String? value) { 
+                    print(value);
+                    formValues['role'] = value ?? 'usuario';
+                   },
+                ),
                 SizedBox(height: 50),
                 ElevatedButton(
                   child: SizedBox(

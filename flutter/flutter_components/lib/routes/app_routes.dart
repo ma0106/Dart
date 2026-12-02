@@ -14,6 +14,7 @@ class AppRoutes {
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Circle Avatar', screen: const AvatarScreen()),
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: const AnimatedScreen()),
     MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Text Inputs', screen: const InputsScreen()),
+    MenuOption(route: 'slider', icon: Icons.slideshow_outlined, name: 'Sliders && Checks', screen: const SliderScreen()),
   ];
 
 
