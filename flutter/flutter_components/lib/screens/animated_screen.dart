@@ -37,8 +37,8 @@ class _AnimatedScreenState extends State<AnimatedScreen> {
       floatingActionButton: FloatingActionButton(
         child: const Icon(Icons.play_arrow, size: 30),
         onPressed: (){
-          _width = _random.nextInt(300).toDouble() + 70;
-          _height = _random.nextInt(300).toDouble() + 70;
+          _width = _random.nextInt(300).toInt() + 70;
+          _height = _random.nextInt(300).toInt() + 70;
           _color = Color.fromRGBO(
             _random.nextInt(256), 
             _random.nextInt(256), 

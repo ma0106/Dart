@@ -13,6 +13,7 @@ class AppRoutes {
     MenuOption(route: 'card', icon: Icons.card_giftcard_outlined, name: 'Tarjetas - Cards', screen: const CardScreen()),
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Circle Avatar', screen: const AvatarScreen()),
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: const AnimatedScreen()),
+    MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Text Inputs', screen: const InputsScreen()),
   ];
 
 
