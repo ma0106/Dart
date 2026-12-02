@@ -11,6 +11,7 @@ class SliderScreen extends StatefulWidget {
 
 class _SliderScreenState extends State<SliderScreen> {
   double _sliderValue = 100.0;
+  bool _sliderEnabled = true;
 
   @override
   Widget build(BuildContext context) {
@@ -25,14 +26,24 @@ class _SliderScreenState extends State<SliderScreen> {
             min: 50,
             max: 400,
             value: _sliderValue,
-            onChanged: (value) {
+            onChanged: _sliderEnabled ? (value) {
               _sliderValue = value;
               print(value);
               setState(() {
 
-              });
-            }
+            });
+            } : null,
             ),
+          Checkbox(
+            value: _sliderEnabled,
+            onChanged: (value) {
+              _sliderEnabled = value ?? true;
+              print(value);
+              setState(() {
+
+              });
+            },
+          ),
         ],
       ),
     );
