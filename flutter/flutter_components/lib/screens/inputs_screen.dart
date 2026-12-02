@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_components/widgets/widgets.dart';
 
 class InputsScreen extends StatelessWidget {
    
@@ -14,33 +15,11 @@ class InputsScreen extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 10),
          child: Column(
            children: [
-             TextFormField(
-              autofocus: true,
-              initialValue: 'Jason Duval',
-              textCapitalization: TextCapitalization.words,
-              onChanged: (value) {
-                print('value: $value');
-              },
-              validator: (value) {
-                if(value!.length < 3) return 'Mínimo 3 caracteres';{
-                }
-              },
-              autovalidateMode: AutovalidateMode.onUserInteraction,
-              decoration:InputDecoration(
-                hintText:'Ingrese el nombre',
-                labelText: 'Nombre',
-                helperText: 'Solo letras',
-                suffixIcon: Icon(Icons.people_outlined),
-                //prefixIcon: Icon(Icons.people_outlined),
-                icon: Icon(Icons.verified_user_outlined),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.only(bottomLeft: Radius.circular(10), topRight: Radius.circular(10))
-                )
-              ),
-             )
+             CustomTextFormField()
            ],
          ),
       ),
     );
   }
 }
+
