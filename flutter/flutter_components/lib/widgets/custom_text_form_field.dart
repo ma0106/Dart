@@ -1,16 +1,36 @@
 import 'package:flutter/material.dart';
 
 class CustomTextFormField extends StatelessWidget {
-  const new({
-    super.key,
-  });
+
+  final String? hintText;
+  final String? labelText;
+  final String? helperText;
+  final IconData? suffixIcon;
+  final IconData? icon;
+  final TextInputType? keyboardType;
+  final bool obscureText;
+
+
+
+  const CustomTextFormField({
+    Key? key,
+    this.hintText,
+    this.labelText,
+    this.helperText,
+    this.suffixIcon,
+    this.icon,
+    this.keyboardType,
+    this.obscureText = false,
+  }) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
      autofocus: true,
-     initialValue: 'Jason Duval',
+     //initialValue: '',
      textCapitalization: TextCapitalization.words,
+     keyboardType: keyboardType,
+      obscureText: obscureText,
      onChanged: (value) {
        print('value: $value');
      },
@@ -20,12 +40,12 @@ class CustomTextFormField extends StatelessWidget {
      },
      autovalidateMode: AutovalidateMode.onUserInteraction,
      decoration:InputDecoration(
-       hintText:'Ingrese el nombre',
-       labelText: 'Nombre',
-       helperText: 'Solo letras',
-       suffixIcon: Icon(Icons.people_outlined),
+       hintText: hintText,
+       labelText: labelText,
+       helperText: helperText,
+       suffixIcon:Icon(suffixIcon),
        //prefixIcon: Icon(Icons.people_outlined),
-       icon: Icon(Icons.verified_user_outlined),
+       icon: Icon(icon),
        /*border: OutlineInputBorder(
          borderRadius: BorderRadius.only(bottomLeft: Radius.circular(10), topRight: Radius.circular(10))
        )*/
