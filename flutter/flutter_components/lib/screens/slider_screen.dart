@@ -44,6 +44,16 @@ class _SliderScreenState extends State<SliderScreen> {
               });
             },
           ),
+          Switch(
+            value: _sliderEnabled,
+            onChanged: (value) {
+              _sliderEnabled = value ?? true;
+              print(value);
+              setState(() {
+
+              });
+            },
+          ),
         ],
       ),
     );
