@@ -15,6 +15,7 @@ class AppRoutes {
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: const AnimatedScreen()),
     MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Text Inputs', screen: const InputsScreen()),
     MenuOption(route: 'slider', icon: Icons.slideshow_outlined, name: 'Sliders && Checks', screen: const SliderScreen()),
+    MenuOption(route: 'listviewbuilder', icon: Icons.image_outlined, name: 'InfiniteScroll', screen: const ListViewBuilderScreen()),
   ];
 
 
